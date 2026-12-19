@@ -98,6 +98,7 @@ Paste the body of a `SKILL.md` into your `AGENTS.md`, or start from [`snippets/A
 | [`flaky-test-investigation`](skills/flaky-test-investigation/SKILL.md) | Investigate and fix intermittent or flaky tests using repeatable reproduction, root-cause isolation, and multi-run verification. |
 | [`performance-profiling`](skills/performance-profiling/SKILL.md) | Find and fix a real performance bottleneck by measuring a baseline, profiling the hot path, changing one thing, and re-measuring. |
 | [`pr-description`](skills/pr-description/SKILL.md) | Generate a pull request title and description from the branch's commits and diff. |
+| [`release-checklist`](skills/release-checklist/SKILL.md) | Walk through cutting a software release safely by verifying version, changelog, CI, breaking changes, and producing release notes and commands. |
 | [`safe-refactor`](skills/safe-refactor/SKILL.md) | Restructure code without changing behavior, in small verified steps. |
 | [`security-check`](skills/security-check/SKILL.md) | Audit code or a diff for common security vulnerabilities (injection, authz gaps, secrets, unsafe deserialization, SSRF, path traversal) and report exploitable issues with fixes. |
 | [`sql-migration-review`](skills/sql-migration-review/SKILL.md) | Review a database schema migration for data loss, locking, rollback and compatibility problems before it runs in production. |
